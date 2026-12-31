@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>地図データについて｜爆走国道〇〇線</title><style>body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;line-height:1.8;color:#1a1f2b}h1{font-size:22px;border-bottom:3px solid #1d5fb0;padding-bottom:6px}h2{font-size:17px;margin-top:28px;color:#1d5fb0}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccd3de;padding:8px 10px;text-align:left;vertical-align:top;font-size:15px}th{background:#eef3fa;width:34%}small{color:#667}code{background:#f0f2f5;padding:1px 4px;border-radius:4px}a{color:#1d5fb0}</style></head><body>
+<h1>地図データについて（ODbL）</h1>
+<p>本アプリのコース（道の形、片側の車線数、高架・橋の区間、インター名など）は、<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> のデータをもとに作成しています。</p>
+<p>地図データ © OpenStreetMap contributors</p>
+<p>OpenStreetMap のデータは <a href="https://opendatacommons.org/licenses/odbl/">Open Database License（ODbL）1.0</a> で提供されています。本アプリのために加工したコースデータ（派生データベース）も、同じ ODbL 1.0 のもとで次のとおり公開します。</p>
+<h2>コースデータ</h2>
+<ul><li><a href="data/r23.txt">r23.txt</a>　国道23号（有松IC → 高棚北IC）</li><li><a href="data/r12.txt">r12.txt</a>　国道12号（美唄 → 奈井江）</li><li><a href="data/r58.txt">r58.txt</a>　国道58号（那覇・天久 → 北谷）</li><li><a href="data/r17.txt">r17.txt</a>　国道17号（浦和南IC → 西新井）</li><li><a href="data/r2.txt">r2.txt</a>　国道2号（明石西 → 高砂）</li><li><a href="data/r357.txt">r357.txt</a>　国道357号（秋津 → 千葉・中央区）</li><li><a href="data/r302.txt">r302.txt</a>　国道302号（有松 → 上社南IC）</li><li><a href="data/shin4.txt">shin4.txt</a>　新4号国道</li><li><a href="data/hakone.txt">hakone.txt</a>　国道1号 箱根（塔之澤 → 小涌谷）</li><li><a href="data/hodogaya.txt">hodogaya.txt</a>　国道16号 保土ケ谷バイパス（狩場JCT → 上川井IC）</li><li><a href="data/r22t.txt">r22t.txt</a>　国道22号 名岐バイパス</li><li><a href="data/r21t.txt">r21t.txt</a>　国道21号 岐大バイパス</li><li><a href="data/r1hm.txt">r1hm.txt</a>　国道1号 浜名バイパス</li><li><a href="data/r25m.txt">r25m.txt</a>　国道25号 名阪国道</li></ul>
+<h2>データの形式</h2>
+<p>テキストファイルで、1 点ずつ <code>;</code> で区切っています。各点は <code>緯度の差,経度の差,片側の車線数,区間の種類[,上下線の分離]</code> です。</p>
+<ul>
+<li>最初の点は緯度・経度そのものを 10万倍した整数、2 点目以降は前の点との差（10万分の1度単位）です。</li>
+<li>区間の種類：<code>B</code> 橋、<code>V</code> 高架、<code>-</code> そのほか。</li>
+<li>上下線の分離：<code>1</code> 中央分離帯あり、<code>0</code> なし（ない点もあります）。</li>
+</ul>
+<p>このページのデータは、ODbL 1.0 の条件（出典の表示、同じライセンスでの共有）に従って自由に利用できます。</p>
+<p><small><a href="./">爆走国道〇〇線 トップ</a></small></p></body></html>
